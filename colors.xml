@@ -1,0 +1,8 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bone">#E8E2D0</color>
+    <color name="bg">#0B0E12</color>
+    <color name="accent">#C0A26E</color>
+    <color name="splash_bg">#111318</color>
+</resources>
